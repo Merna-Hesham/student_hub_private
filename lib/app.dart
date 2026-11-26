@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_online/screens/welcome_screen.dart';
+import 'package:flutter_online/screens/main_shell.dart';
 import 'package:flutter_online/theme/app_theme.dart';
 
 class StudentHupApp extends StatelessWidget{
@@ -14,7 +14,7 @@ class StudentHupApp extends StatelessWidget{
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       themeMode: ThemeMode.system,
-      home: WelcomeScreen(),
+      home: const MainShell(),
     );
   }
 }

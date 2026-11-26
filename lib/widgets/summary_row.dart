@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_online/data/sample_data.dart';
+import 'package:flutter_online/utils/grades.dart';
 import 'package:flutter_online/widgets/summary_card.dart';
 
 class SummaryRow extends StatelessWidget{
@@ -11,7 +13,7 @@ class SummaryRow extends StatelessWidget{
      children: [
        Expanded(
          child: SummaryCard(
-           value: '6',
+           value: '${allCourses.length}',
            label: 'Courses',
          ),
        ),
@@ -20,7 +22,7 @@ class SummaryRow extends StatelessWidget{
 
        Expanded(
          child: SummaryCard(
-           value: '18',
+           value: '${totalCredits()}',
            label: 'Credits',
          ),
        ),
@@ -29,7 +31,7 @@ class SummaryRow extends StatelessWidget{
 
        Expanded(
          child: SummaryCard(
-           value: '3.14',
+           value: calculateGpa().toStringAsFixed(2),
            label: 'GPA',
          ),
        ),
